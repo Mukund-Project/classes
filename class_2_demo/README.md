@@ -3,7 +3,7 @@
 Everything follows the Notes 2 deck: Part 0 (page structure) is slides 1–17, Part 1 (CSS) is slides 18–32, Part 2 (Tailwind) is slides 33–41.
 
 ## Before class (2 minutes)
-1. Unzip, then in VS Code: **File → Open Folder → class-2-portfolio** (open this folder itself, so the screen-share settings load: big font, no minimap, auto-save).
+1. Unzip, then in VS Code: **File → Open Folder → class_2_demo** (open this folder itself, so the screen-share settings load: big font, no minimap, auto-save).
 2. Right-click `index.html` → **Open with Live Server**. It links to every demo.
 3. Tailwind demos need internet (Tailwind loads from a script).
 

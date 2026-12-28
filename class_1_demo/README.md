@@ -3,7 +3,7 @@
 Code for every coding slide in the Class 1 deck. Each file starts with a comment naming the slide it goes with.
 
 ```
-class-1-portfolio/
+class_1_demo/
 ├── .vscode/              VS Code settings + recommended extensions
 ├── 00-demos/             short demos for the concept slides (11–29)
 ├── 01-html/              end state of live build 1 (slide 16)
@@ -18,7 +18,7 @@ class-1-portfolio/
 ### Install
 1. **VS Code**: https://code.visualstudio.com
 2. **Google Chrome** (for DevTools)
-3. Open this folder in VS Code: **File → Open Folder… → class-1-portfolio**
+3. Open this folder in VS Code: **File → Open Folder… → class_1_demo**
 4. VS Code will ask *"Do you want to install the recommended extensions?"* → **Install**.
    Or install them by hand from the Extensions panel (Ctrl+Shift+X / Cmd+Shift+X):
 
