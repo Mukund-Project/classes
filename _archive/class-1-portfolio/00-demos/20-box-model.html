@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Slide 20: box model</title>
+  <style>
+    body { font-family: Arial, sans-serif; }
+
+    .card {
+      width: 300px;
+      padding: 16px;
+      border: 1px solid #ccc;
+      margin: 24px;
+      background: #f3e8ff;
+    }
+
+    /* Default: width is only the content. Real width = 300 + 16*2 + 1*2 = 334px */
+    .content-box { box-sizing: content-box; }
+
+    /* With border-box: real width is exactly 300px */
+    .border-box { box-sizing: border-box; }
+  </style>
+</head>
+<body>
+  <!-- Open DevTools > Elements > Computed on each box to show the box model -->
+  <div class="card content-box">content-box: 334px wide on screen</div>
+  <div class="card border-box">border-box: 300px wide on screen</div>
+
+  <!-- Quiz question 2 on slide 31: 200 + 20*2 + 2*2 = 244px -->
+</body>
+</html>

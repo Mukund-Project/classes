@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Slide 14: forms</title>
+</head>
+<body>
+
+  <!-- Demo: click "Send" with the email empty to show built-in validation -->
+  <form>
+    <label for="email">Email</label>
+    <input type="email" id="email" name="email" required>
+    <label for="msg">Message</label>
+    <textarea id="msg" name="msg"></textarea>
+
+    <button type="submit">Send</button>
+  </form>
+
+  <hr>
+
+  <!-- Input types from the slide -->
+  <form>
+    <p><label for="t1">text</label> <input type="text" id="t1"></p>
+    <p><label for="t2">email</label> <input type="email" id="t2"></p>
+    <p><label for="t3">password</label> <input type="password" id="t3"></p>
+    <p><label for="t4">number</label> <input type="number" id="t4" min="0" max="10"></p>
+    <p><input type="checkbox" id="t5"> <label for="t5">checkbox</label></p>
+    <p>
+      <input type="radio" id="r1" name="level"> <label for="r1">Beginner</label>
+      <input type="radio" id="r2" name="level"> <label for="r2">Intermediate</label>
+    </p>
+    <p><label for="t6">date</label> <input type="date" id="t6"></p>
+    <p><label for="t7">file</label> <input type="file" id="t7"></p>
+  </form>
+
+</body>
+</html>

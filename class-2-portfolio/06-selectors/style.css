@@ -1,0 +1,5 @@
+/* Selectors: tag, class, id */
+
+h1 { color: navy; }
+.intro { color: gray; }
+#hire-btn { background: gold; }

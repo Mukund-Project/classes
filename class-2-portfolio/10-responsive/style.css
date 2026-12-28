@@ -1,0 +1,46 @@
+/* Box model: put this at the top */
+* {
+  box-sizing: border-box;
+}
+
+/* Your first stylesheet */
+body {
+  font-family: Arial, sans-serif;
+  background: whitesmoke;
+}
+
+.card {
+  background: white;
+  text-align: center;
+
+  /* Box model */
+  width: 320px;
+  padding: 24px;
+  border: 2px solid lightgray;
+  border-radius: 16px;
+  margin: 40px auto; /* centers it */
+}
+
+.card h2 { color: royalblue; }
+
+/* Navbar with Flexbox */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.links { display: flex; gap: 24px; }
+
+/* Responsive */
+.cards {
+  display: flex;
+  gap: 24px;
+}
+
+/* phones: screens up to 600px wide */
+@media (max-width: 600px) {
+  .cards {
+    flex-direction: column;
+  }
+}

@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>John Doe | Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Slide 24: same page as 01-html, plus class names and style.css -->
+
+  <header class="nav">
+    <h1 class="logo">John Doe</h1>
+    <nav class="nav-links">
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="about" class="hero">
+      <img src="avatar.svg" alt="Photo of John Doe" width="160">
+      <h2>Hi, I'm John 👋</h2>
+      <p>
+        I'm learning web development. I like building <strong>clean</strong>,
+        <em>fast</em> websites that are easy to use.
+      </p>
+      <ul class="skills">
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>Tailwind</li>
+      </ul>
+    </section>
+
+    <section id="projects" class="section">
+      <h2>Projects</h2>
+      <div class="projects">
+        <article class="card">
+          <h3>Weather App</h3>
+          <p>Shows the current weather for any city.</p>
+          <a href="https://github.com" target="_blank">View on GitHub →</a>
+        </article>
+
+        <article class="card">
+          <h3>Recipe Finder</h3>
+          <p>Search recipes by the ingredients you have at home.</p>
+          <a href="https://github.com" target="_blank">View on GitHub →</a>
+        </article>
+
+        <article class="card">
+          <h3>Expense Tracker</h3>
+          <p>Track daily spending and see where your money goes.</p>
+          <a href="https://github.com" target="_blank">View on GitHub →</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <h2>Contact me</h2>
+      <form class="contact">
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name" required>
+
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="msg">Message</label>
+        <textarea id="msg" name="msg" rows="4"></textarea>
+
+        <button type="submit">Send</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© 2026 John Doe</p>
+    <div class="social">
+      <a href="https://github.com" target="_blank">GitHub</a>
+      <a href="https://linkedin.com" target="_blank">LinkedIn</a>
+    </div>
+  </footer>
+
+</body>
+</html>

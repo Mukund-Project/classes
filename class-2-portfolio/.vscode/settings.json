@@ -1,0 +1,14 @@
+{
+  // Screen-share settings: big, clean code that the back row can read.
+  "editor.fontSize": 20,
+  "editor.lineHeight": 1.6,
+  "editor.tabSize": 2,
+  "editor.wordWrap": "on",
+  "editor.minimap.enabled": false,
+  "editor.stickyScroll.enabled": false,
+  "editor.renderWhitespace": "none",
+  "breadcrumbs.enabled": false,
+  "terminal.integrated.fontSize": 18,
+  "files.autoSave": "afterDelay",
+  "liveServer.settings.port": 5501
+}

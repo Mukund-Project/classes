@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Slides 19-21: selectors, specificity, units, colors</title>
+  
+  <style>
+    /* ===== Slide 19: selectors ===== */
+    h1 { color: #0f172a; }               /* element */
+    .card { padding: 16px; background: #f1f5f9; }  /* class */
+    #contact { margin-top: 40px; }       /* id */
+    nav a:hover { color: #e34f26; }      /* descendant + state */
+
+    /* ===== Slide 19: specificity. Which color wins for the <p> below? ===== */
+    p { color: black; }                  /* element: weakest */
+    .note { color: purple; }             /* class beats element */
+    #special { color: orange; }          /* id beats class */
+    /* Inline style="..." on the tag beats all of these. */
+
+    /* ===== Slide 21: units ===== */
+    .px  { font-size: 20px; }
+    .rem { font-size: 1.25rem; }         /* 1rem = 16px by default, so 20px */
+    .pct { width: 50%; background: #e9d5ff; }
+    .vw  { width: 30vw; background: #cffafe; }
+
+    /* ===== Slide 21: the same orange four ways ===== */
+    .c1 { color: orangered; }
+    .c2 { color: #e34f26; }
+    .c3 { color: rgb(227, 79, 38); }
+    .c4 { color: hsl(13, 77%, 52%); }
+  </style>
+</head>
+<body>
+
+  <h1>Selectors</h1>
+  <nav><a href="#">Hover me</a></nav>
+  <div class="card">I'm a .card</div>
+  <section id="contact">I'm #contact (40px margin on top)</section>
+
+  <h2>Specificity</h2>
+  <!-- Remove id="special", then class="note", to show each rule taking over -->
+  <p class="note" id="special">What color am I?</p>
+  <p class="note" id="special" style="color: green;">Inline style wins</p>
+
+  <h2>Units</h2>
+  <p class="px">20px text</p>
+  <p class="rem">1.25rem text (also 20px)</p>
+  <div class="pct">50% of the parent's width</div>
+  <div class="vw">30% of the screen's width. Resize the window.</div>
+
+  <h2>Colors</h2>
+  <p class="c1">named: orangered</p>
+  <p class="c2">hex: #e34f26</p>
+  <p class="c3">rgb(227, 79, 38)</p>
+  <p class="c4">hsl(13, 77%, 52%)</p>
+
+</body>
+</html>

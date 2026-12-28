@@ -1,0 +1,13 @@
+{
+  "editor.fontSize": 18,
+  "editor.formatOnSave": true,
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+  "editor.wordWrap": "on",
+  "editor.minimap.enabled": false,
+  "editor.linkedEditing": true,
+  "files.autoSave": "afterDelay",
+  "workbench.colorTheme": "Default Dark Modern",
+  "terminal.integrated.fontSize": 16,
+  "emmet.triggerExpansionOnTab": true,
+  "liveServer.settings.donotShowInfoMsg": true
+}

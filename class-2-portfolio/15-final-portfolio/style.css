@@ -1,0 +1,164 @@
+/* Final portfolio: only what we learned today */
+
+/* Box model: put this at the top */
+* {
+  box-sizing: border-box;
+}
+
+/* The whole page */
+body {
+  font-family: Arial, sans-serif;
+  background: whitesmoke;
+  color: black;
+  margin: 0;
+}
+
+main {
+  width: 960px;
+  max-width: 100%;
+  margin: 0 auto;   /* centers the page */
+  padding: 0 24px;
+}
+
+a { color: royalblue; }
+
+/* Navbar with Flexbox */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: navy;
+  padding: 16px 40px;
+}
+
+.logo { color: white; margin: 0; }
+
+.links { display: flex; gap: 24px; }
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+}
+
+/* About (hero): photo and text in a row */
+.hero {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  padding: 64px 0;
+}
+
+.hero img {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;          /* round photo */
+  border: 6px solid white;
+  box-shadow: 0 10px 30px lightgray;
+}
+
+.hero h1 { font-size: 48px; margin: 0 0 12px; }
+
+.hero p { color: dimgray; font-size: 18px; }
+
+.highlight { color: royalblue; }
+
+/* Button */
+.btn {
+  display: inline-block;       /* lets padding work on a link */
+  background: royalblue;
+  color: white;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  text-decoration: none;       /* removes the underline */
+}
+
+/* Section headings */
+.section-title {
+  color: navy;
+  border-bottom: 3px solid royalblue;
+  padding-bottom: 8px;
+  margin-top: 56px;
+}
+
+/* Project cards: a row on laptops */
+.cards {
+  display: flex;
+  gap: 24px;
+}
+
+.card {
+  background: white;
+  padding: 16px;
+  border: 2px solid lightgray;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px lightgray;
+}
+
+.card img {
+  width: 100%;
+  border-radius: 8px;
+}
+
+.card h3 { color: navy; margin: 12px 0 4px; }
+
+.card p { color: gray; }
+
+/* Skills */
+.skills { padding: 0; }
+
+.skills li {
+  background: white;
+  padding: 12px 16px;
+  margin-bottom: 8px;
+  border-radius: 8px;
+  list-style: none;
+}
+
+/* Contact form: one field per line */
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  width: 480px;
+  max-width: 100%;
+}
+
+.contact-form input,
+.contact-form textarea {
+  padding: 12px;
+  border: 2px solid lightgray;
+  border-radius: 8px;
+  font-size: 16px;
+  font-family: Arial, sans-serif;
+}
+
+.contact-form .btn { margin-top: 8px; }
+
+/* Footer */
+.footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: navy;
+  color: white;
+  padding: 16px 40px;
+  margin-top: 64px;
+}
+
+.footer a { color: white; }
+
+/* Phones: screens up to 600px wide */
+@media (max-width: 600px) {
+  .navbar,
+  .hero,
+  .cards,
+  .footer {
+    flex-direction: column;
+  }
+
+  .hero { text-align: center; }
+
+  .hero h1 { font-size: 36px; }
+}

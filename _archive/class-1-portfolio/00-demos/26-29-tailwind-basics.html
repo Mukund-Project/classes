@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Slides 26-29: Tailwind basics</title>
+  <!-- Slide 27: Play CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <style>
+    /* Slide 26: the plain CSS version of the same button */
+    .btn {
+      background: #0891b2;
+      color: white;
+      padding: 8px 16px;
+      border-radius: 8px;
+    }
+  </style>
+</head>
+<body class="p-8 space-y-12 font-sans">
+
+  <!-- ===== Slide 26: same button, two ways ===== -->
+  <section>
+    <h2 class="text-2xl font-bold mb-4">Plain CSS vs Tailwind</h2>
+    <button class="btn">Send (plain CSS)</button>
+    <button class="bg-cyan-600 text-white px-4 py-2 rounded-lg">Send (Tailwind)</button>
+  </section>
+
+  <!-- ===== Slide 28: core utilities ===== -->
+  <section>
+    <h2 class="text-2xl font-bold mb-4">Core utilities</h2>
+
+    <!-- Spacing: 1 unit = 0.25rem = 4px, so p-4 = 16px -->
+    <div class="p-4 mt-8 bg-slate-100">p-4 mt-8</div>
+    <div class="px-6 m-2 bg-slate-100">px-6 m-2</div>
+    <div class="flex gap-4 mt-4"><span class="p-2 bg-slate-200">gap-4</span><span class="p-2 bg-slate-200">between</span><span class="p-2 bg-slate-200">items</span></div>
+
+    <!-- Sizing -->
+    <div class="w-64 mt-4 bg-cyan-100">w-64 (16rem)</div>
+    <div class="w-full max-w-3xl mt-4 bg-cyan-100">w-full max-w-3xl</div>
+    <!-- h-screen = full screen height; uncomment to show -->
+    <!-- <div class="h-screen bg-cyan-50">h-screen</div> -->
+
+    <!-- Typography -->
+    <p class="text-xl font-bold leading-relaxed mt-4">text-xl font-bold</p>
+
+    <!-- Colors and borders -->
+    <div class="mt-4 p-4 bg-white text-cyan-600 border border-slate-200 rounded-xl shadow-md">
+      bg-white text-cyan-600 border rounded-xl shadow-md
+    </div>
+
+    <!-- Flex -->
+    <div class="flex items-center justify-between mt-4 p-4 bg-slate-900 text-white">
+      <span>left</span><span>flex justify-between</span><span>right</span>
+    </div>
+    <div class="flex flex-col items-center mt-4 p-4 bg-slate-100">
+      <span>flex-col</span><span>items-center</span>
+    </div>
+  </section>
+
+  <!-- ===== Slide 29: states and responsive ===== -->
+  <section>
+    <h2 class="text-2xl font-bold mb-4">States and responsive</h2>
+
+    <!-- Resize the window or use the DevTools device toolbar: column below 768px, row above -->
+    <div class="flex flex-col md:flex-row gap-6">
+      <article class="flex-1 p-6 rounded-xl shadow hover:shadow-lg transition">Card 1 (hover me)</article>
+      <article class="flex-1 p-6 rounded-xl shadow hover:shadow-lg transition">Card 2</article>
+      <article class="flex-1 p-6 rounded-xl shadow hover:shadow-lg transition">Card 3</article>
+    </div>
+
+    <input placeholder="Click me to see the focus ring"
+      class="mt-6 w-full max-w-md px-3 py-2 border rounded-lg focus:outline-none focus:ring-2 focus:ring-cyan-500">
+
+    <!-- Breakpoint indicator: shows which prefix is active right now -->
+    <p class="mt-6 font-bold">
+      Current breakpoint:
+      <span class="sm:hidden">none (under 640px)</span>
+      <span class="hidden sm:inline md:hidden">sm</span>
+      <span class="hidden md:inline lg:hidden">md</span>
+      <span class="hidden lg:inline xl:hidden">lg</span>
+      <span class="hidden xl:inline">xl</span>
+    </p>
+  </section>
+
+</body>
+</html>

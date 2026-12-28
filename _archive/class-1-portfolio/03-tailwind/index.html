@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>John Doe | Portfolio</title>
+  <!-- Slide 27: Tailwind Play CDN (no style.css needed) -->
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body class="font-sans text-slate-900 leading-relaxed">
+
+  <!-- Slide 30: same page, styled only with Tailwind classes -->
+
+  <!-- Nav: flex justify-between items-center -->
+  <header class="flex justify-between items-center px-8 py-4 bg-slate-900">
+    <h1 class="text-xl font-bold text-white">John Doe</h1>
+    <nav class="flex gap-6">
+      <a href="#about" class="text-slate-300 hover:text-white">About</a>
+      <a href="#projects" class="text-slate-300 hover:text-white">Projects</a>
+      <a href="#contact" class="text-slate-300 hover:text-white">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero: centered with flex -->
+    <section id="about" class="flex flex-col items-center justify-center gap-3 min-h-[70vh] px-6 py-12 bg-slate-100 text-center">
+      <img src="avatar.svg" alt="Photo of John Doe" class="w-40 h-40 rounded-full">
+      <h2 class="text-4xl font-bold">Hi, I'm John 👋</h2>
+      <p class="max-w-lg text-slate-600">
+        I'm learning web development. I like building <strong>clean</strong>,
+        <em>fast</em> websites that are easy to use.
+      </p>
+      <ul class="flex gap-2">
+        <li class="px-3 py-1 rounded-full bg-cyan-600 text-white text-sm">HTML</li>
+        <li class="px-3 py-1 rounded-full bg-cyan-600 text-white text-sm">CSS</li>
+        <li class="px-3 py-1 rounded-full bg-cyan-600 text-white text-sm">Tailwind</li>
+      </ul>
+    </section>
+
+    <!-- Cards: flex-col on mobile, md:flex-row on 768px and up -->
+    <section id="projects" class="max-w-5xl mx-auto px-6 py-16">
+      <h2 class="text-3xl font-bold mb-6">Projects</h2>
+      <div class="flex flex-col md:flex-row gap-6">
+        <article class="flex-1 p-6 border border-slate-200 rounded-xl hover:shadow-lg transition">
+          <h3 class="text-lg font-bold mb-2">Weather App</h3>
+          <p class="text-slate-600 mb-4">Shows the current weather for any city.</p>
+          <a href="https://github.com" target="_blank" class="text-cyan-600 font-semibold hover:underline">View on GitHub →</a>
+        </article>
+
+        <article class="flex-1 p-6 border border-slate-200 rounded-xl hover:shadow-lg transition">
+          <h3 class="text-lg font-bold mb-2">Recipe Finder</h3>
+          <p class="text-slate-600 mb-4">Search recipes by the ingredients you have at home.</p>
+          <a href="https://github.com" target="_blank" class="text-cyan-600 font-semibold hover:underline">View on GitHub →</a>
+        </article>
+
+        <article class="flex-1 p-6 border border-slate-200 rounded-xl hover:shadow-lg transition">
+          <h3 class="text-lg font-bold mb-2">Expense Tracker</h3>
+          <p class="text-slate-600 mb-4">Track daily spending and see where your money goes.</p>
+          <a href="https://github.com" target="_blank" class="text-cyan-600 font-semibold hover:underline">View on GitHub →</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- Form: rounded inputs with focus rings -->
+    <section id="contact" class="max-w-5xl mx-auto px-6 py-16">
+      <h2 class="text-3xl font-bold mb-6">Contact me</h2>
+      <form class="flex flex-col gap-2 max-w-md">
+        <label for="name" class="font-semibold">Name</label>
+        <input type="text" id="name" name="name" required
+          class="mb-2 px-3 py-2 border border-slate-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-cyan-500">
+
+        <label for="email" class="font-semibold">Email</label>
+        <input type="email" id="email" name="email" required
+          class="mb-2 px-3 py-2 border border-slate-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-cyan-500">
+
+        <label for="msg" class="font-semibold">Message</label>
+        <textarea id="msg" name="msg" rows="4"
+          class="mb-2 px-3 py-2 border border-slate-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-cyan-500"></textarea>
+
+        <button type="submit"
+          class="self-start px-6 py-2 rounded-lg bg-cyan-600 text-white font-semibold hover:bg-cyan-700">
+          Send
+        </button>
+      </form>
+    </section>
+  </main>
+
+  <!-- Homework preview: dark footer -->
+  <footer class="flex flex-col md:flex-row justify-between items-center gap-2 px-8 py-6 bg-slate-900 text-slate-300">
+    <p>© 2026 John Doe</p>
+    <div class="flex gap-4">
+      <a href="https://github.com" target="_blank" class="hover:text-white">GitHub</a>
+      <a href="https://linkedin.com" target="_blank" class="hover:text-white">LinkedIn</a>
+    </div>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,8 @@
+{
+  "name": "my-first-backend",
+  "version": "1.0.0",
+  "main": "server.js",
+  "scripts": {
+    "start": "node --env-file=.env server.js"
+  }
+}
